@@ -68,7 +68,7 @@ footer{padding:25px;text-align:center;border-top:1px solid #514936;color:#c5bba9
 </div>
 <div class="card">
 <h3>تصميم المساحات</h3>
-<p>استغلال ذكي للمساحات وتنسيق متكامل.</p>
+<p>استغلال ذكي للمساحات وتنسيق متكامل.</p>~
 </div>
 <div class="card">
 <h3>الإشراف الهندسي</h3>
@@ -77,32 +77,49 @@ footer{padding:25px;text-align:center;border-top:1px solid #514936;color:#c5bba9
 </div>
 </section>
 
+ 
 <section class="gallery" id="gallery">
 <h2>معرض أعمالنا</h2>
-<p>أفكار عصرية ولمسات فاخرة</p>
+<p>تصاميم عصرية ولمسات من الفخامة</p>
 <div class="gallery-box">
+<script>
+const photos = [
+"ClosetsWorld-KSA-FullBedroomsSets-6.webp",
+"FB_IMG_1790961541065.jpg",
+"FB_IMG_1790961544272.jpg",
+"FB_IMG_1792432365991.jpg",
+"FB_IMG_1792432373680.jpg",
+"FB_IMG_1792432375077.jpg",
+"FB_IMG_1792432378742.jpg",
+"FB_IMG_1792432381222.jpg",
+"FB_IMG_1792432383319.jpg",
+"FB_IMG_1792432387797.jpg",
+"FB_IMG_1792933513806.jpg",
+"FB_IMG_1792933525906.jpg",
+"FB_IMG_1792933528427.jpg"
+];
+photos.forEach(photo => {
+document.write(`
 <div>
-<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="تصميم غرفة معيشة">
-<p>تصميم غرف المعيشة</p>
+<a href="${photo}" target="_blank" rel="noopener">
+<img src="${photo}" loading="lazy" alt="Interior Design">
+</a>
 </div>
-<div>
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="تصميم داخلي فاخر">
-<p>التصميم الداخلي الفاخر</p>
-</div>
-<div>
-<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="تصميم منزل عصري">
-<p>المساحات العصرية</p>
-</div>
+`);
+});
+</script>
 </div>
 </section>
 
 <section class="contact" id="contact">
 <h2>تواصل معنا</h2>
-<p>يسعدنا أن نكون جزءاً من مشروعك القادم.</p>
-<p>الهاتف: <a href="tel:0549366224" dir="ltr">0549366224</a></p>
-<p>البريد الإلكتروني:
-<a href="mailto:mahmouddarwish499@gmail.com">mahmouddarwish499@gmail.com</a>
+<p>يسعدنا أن نكون جزءًا من مشروعك القادم</p>
+<p>الهاتف:
+<a href="tel:0549366224" dir="ltr">0549366224</a>
 </p>
+<p>البريد الإلكتروني:</p>
+<a href="mailto:mahmouddarwish499@gmail.com">mahmouddarwish499@gmail.com</a>
+<br>
 <a class="btn" href="https://wa.me/966549366224">تواصل عبر واتساب</a>
 </section>
 
@@ -116,3 +133,4 @@ Interior Design & Execution
 
 </body>
 </html>
+
